@@ -76,3 +76,9 @@ platform.
 
 - Learn how to contribute to the various WRIMS documentation projects.
 - Documentation style guide. 
+
+.. toctree::
+    :maxdepth: 2
+
+    All WRIMS Docs<index>
+    Contribute<contribution-guide>
