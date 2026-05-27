@@ -84,3 +84,4 @@ Site Content
     :maxdepth: 2
 
     Contribute<contribution-guide>
+    WRIMS GUI User Guide<wrims-gui-user-guide>

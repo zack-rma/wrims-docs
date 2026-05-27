@@ -70,7 +70,7 @@ Sphinx   `Sphinx Basics`_
 =======  =========
 
 Most likely, you won't need to change the ``docs/conf.py``, 
-``docs/requorements.txt``, nor the ``.readthedocs.yaml`` configuration files. 
+``docs/requirements.txt``, nor the ``.readthedocs.yaml`` configuration files.
 Most content changes only require creating/editing ``*.rst`` files, and adding 
 images or other static content. 
 
