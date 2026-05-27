@@ -83,5 +83,4 @@ Site Content
 .. toctree::
     :maxdepth: 2
 
-    All WRIMS Docs<index>
     Contribute<contribution-guide>
